@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <a href="https://aminul-cse.github.io/">
+  <a href="https://aminul412.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-View-0A66C2?style=for-the-badge" />
   </a>
   <a href="mailto:aminulcse2023@gmail.com">
